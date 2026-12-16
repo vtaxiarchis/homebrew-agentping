@@ -1,6 +1,6 @@
 cask "agentping" do
-  version "1.2.0"
-  sha256 "be7f6940fa53a089ab39ca7052c04842cc99649c542e5619e3d8b8edb41a363f"
+  version "1.2.1"
+  sha256 "333e1a9da7cc3f3147b2fbf45f12edc04ecc6685f16551eb0e89e2ed728017a4"
 
   url "https://github.com/vtaxiarchis/agentping/releases/download/v#{version}/AgentPing-macOS-universal.zip"
   name "AgentPing"
@@ -15,6 +15,7 @@ cask "agentping" do
   zap trash: [
     "~/Applications/AgentPing.app",
     "~/Library/Preferences/com.agentping.app.plist",
+    "~/Library/Preferences/com.vtaxiarchis.agentping.plist",
     "~/.agentping",
   ]
 end
