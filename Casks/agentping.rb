@@ -1,6 +1,6 @@
 cask "agentping" do
-  version "1.3.0"
-  sha256 "4c93dc2f86c72cdb07d01ce23ca7a1ad5b5393a0414f9599a72737f80ced84fb"
+  version "1.4.0"
+  sha256 "08a69a105a8575a5d023e5c89967f326efa21207d363531a8e6dc959e1c8038d"
 
   url "https://github.com/vtaxiarchis/agentping/releases/download/v#{version}/AgentPing-macOS-universal.zip"
   name "AgentPing"
